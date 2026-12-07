@@ -1,20 +1,18 @@
 // ─── Single source of truth for identity, navigation and outbound links ───────
 
 export const SITE_CONFIG = {
-  name: "Adewumi Ayomiposi Maria",
-  shortName: "MARIA.DEV",
-  role: "Frontend Engineer",
-  tagline: "Responsive, accessible interfaces built to production standard",
+  name: "Bowoto Jeremiah Temitope",
+  shortName: "JERRY.DEV",
+  role: "Backend Engineer",
+  tagline: "Building secure, scalable and reliable backend systems",
   location: "Lagos, Nigeria",
-  email: "ayomiposiadewumi@gmail.com",
-  // NOTE: Stored in international format (+234 replaces the leading 0 of
-  // 08087134796) so the tel: link dials correctly from outside Nigeria too.
-  phone: "+2348087134796",
-  githubHandle: "AdewumiMaria",
-  githubUrl: "https://github.com/AdewumiMaria",
+  email: "bowoto47@gmail.com",
+  phone: "+2347042642921",
+  githubHandle: "jerrysHacktive",
+  githubUrl: "https://github.com/jerrysHacktive",
   availability: "Available — immediate start",
   description:
-    "Frontend engineer building responsive, accessible and high-performance web applications with React, Next.js and TypeScript — from pixel-accurate UI to API-integrated dashboards.",
+    "Backend engineer focused on building secure, scalable and efficient server-side applications using Node.js, Express.js, TypeScript and databases. Experienced in developing REST APIs, implementing authentication and managing data to power reliable web applications.",
 } as const;
 
 export const NAV_LINKS = [

@@ -59,8 +59,7 @@ const Hero = () => {
             variants={itemVariants}
             className="mt-6 text-balance text-4xl font-bold leading-[1.08] tracking-tight text-ink md:text-6xl"
           >
-            Crafting responsive, <span className="text-royal">accessible</span>{" "}
-            interfaces that ship production-ready.
+            Building secure, <span className="text-royal">scalable</span> backend systems that power reliable, production-ready applications.
           </Motion.h1>
 
           <Motion.p
@@ -97,8 +96,8 @@ const Hero = () => {
           >
             {[
               { label: "Based in", value: "Lagos, NG" },
-              { label: "Focus", value: "Frontend" },
-              { label: "Stack", value: "TS / Next.js" },
+              { label: "Focus", value: "Backend" },
+              { label: "Stack", value: "JS / Next.js" },
             ].map((stat) => (
               <div key={stat.label}>
                 <dt className="font-mono text-[10px] uppercase tracking-[0.14em] text-ink-subtle">
@@ -123,7 +122,7 @@ const Hero = () => {
           <div className="relative border border-line bg-surface p-3">
             <div className="relative aspect-[4/5] overflow-hidden bg-surface-muted">
               <Image
-                src="/images/passport.jpeg"
+                src="/images/bowoto.png"
                 alt={`Portrait of ${SITE_CONFIG.name}`}
                 fill
                 // NOTE: `fill` + `sizes` replaces the old fixed width/height, which

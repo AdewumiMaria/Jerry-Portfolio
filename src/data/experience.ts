@@ -9,76 +9,149 @@
 // them into one card lost most of the detail.
 
 export const EXPERIENCES = [
-  {
+ {
     id: "shanks-africa-shankstix",
-    role: "Frontend Engineer — ShanksTix",
+    role: "Backend Engineer",
     company: "SHANKS Africa · Lagos, Nigeria",
     period: "Oct 2025 — Present",
     isCurrent: true,
+    project: "ShanksTix — Enterprise Event Management & Ticketing Platform",
     summary:
-      "Co-architected and built the frontend of an enterprise event management and ticketing platform serving 100+ active users — every public-facing page, most of the backend API integration, and the full admin dashboard.",
+      "Co-architected and developed the backend for an event management and ticketing platform serving 100+ active users, building core services for authentication, event management, payments, notifications and infrastructure.",
     highlights: [
-      "Built the public site: landing, event detail, account pages, Work With Us, About, Privacy Policy and Features.",
-      "Implemented event filtering and sorting (location, category, price, date) with debounced search and optimistic loading states.",
-      "Delivered the admin dashboard — Overview, Finance, Co-host, Marketing, Attendee, Organizer and Events modules.",
-      "Built the Finance module's KYC review interface for verifying organizer NIN submissions and bank account resolution.",
-      "Integrated REST APIs across auth, events, payments, KYC and notifications, with client-side caching that complements the backend's Redis layer.",
-      "Added error states and retry logic for async operations such as email/SMS queuing and payment webhooks.",
+      "Built authentication with email, phone, Google OAuth 2.0, magic links, JWT, refresh token rotation and 2FA.",
+      "Implemented RBAC for four user roles: Organizer, Attendee, Admin and Gate Staff.",
+      "Developed event discovery APIs with advanced filtering, PostgreSQL indexing and Redis caching.",
+      "Built organizer services for event creation, ticket management and user profiles.",
+      "Integrated Korapay NIN verification and Paystack bank account resolution for secure organizer withdrawals.",
+      "Integrated Paystack payments and built campaign notifications across SMS, WhatsApp and email.",
+      "Implemented asynchronous email processing with pg-boss and Nodemailer.",
+      "Optimized critical API routes to under 200ms using Redis caching and PostgreSQL indexing.",
+      "Configured PM2 load balancing across four processes and containerized deployments with Docker.",
+      "Implemented Winston logging and improved analytics query performance by 40%."
     ],
-    tags: ["TypeScript", "Next.js", "Context API", "Tailwind CSS", "Axios"],
+    tags: [
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "Prisma ORM",
+      "Redis",
+      "Docker",
+      "PM2",
+      "Paystack",
+      "Passport.js"
+    ],
   },
+
   {
     id: "shanks-africa-shankslink",
-    role: "Frontend Engineer — ShanksLink",
+    role: "Backend Engineer",
     company: "SHANKS Africa · Lagos, Nigeria",
     period: "Oct 2025 — Present",
     isCurrent: true,
+    project: "ShanksLink — Internal Communication & Team Chat Platform",
     summary:
-      "Built the frontend and Staff Dashboard for an internal communication and team chat platform, wiring responsive, reusable interfaces to the backend's REST APIs and Socket.IO services.",
+      "Designed and built the backend for an internal communication platform, covering real-time messaging, staff management, notifications and role-based access using a layered architecture.",
     highlights: [
-      "Developed direct and group messaging — conversation lists, chat view, composer and real-time message updates.",
-      "Integrated Socket.IO for live messages, online/offline presence and in-app notifications.",
-      "Supported text, image/file attachments, voice notes, emojis and message actions in chat.",
-      "Built the staff directory with search, filtering and profile viewing, plus an editable profile with validated forms and uploads.",
-      "Delivered announcements (normal and urgent, with acknowledgement) and a read/unread notification centre.",
-      "Handled loading, empty, error and success states consistently across every API-driven view.",
+      "Implemented JWT authentication with refresh token rotation, reuse detection and session revocation.",
+      "Enforced Staff/Admin RBAC with centralized Zod validation and global error handling.",
+      "Built real-time direct and group messaging with Socket.IO, including message pagination, mentions and online presence.",
+      "Implemented secure conversation-room authorization and multi-device presence tracking.",
+      "Developed group management, department-based membership synchronization and staff directory APIs.",
+      "Integrated Cloudflare R2 with presigned URLs for image, video, document and voice-note uploads.",
+      "Built admin announcements, staff acknowledgements and real-time in-app notifications.",
+      "Implemented secure staff invitations with expiring SHA-256 hashed tokens and transactional email delivery.",
+      "Documented APIs with Swagger/OpenAPI and maintained Postman tests for REST and Socket.IO events."
     ],
-    tags: ["TypeScript", "Next.js", "React", "Socket.IO", "Tailwind CSS"],
+    tags: [
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "Prisma ORM",
+      "Socket.IO",
+      "Cloudflare R2",
+      "Zod",
+      "Swagger/OpenAPI"
+    ],
   },
+
   {
-    id: "shanks-media-intern",
-    role: "Frontend Developer Intern",
-    company: "Shanks Media & Software Company Limited",
-    period: "Jan 2026 — Mar 2026",
+    id: "side-quest-intern",
+    role: "Backend Developer Intern",
+    company: "Side Quest · New York City, USA (Remote)",
+    period: "Jun 2025 — Aug 2025",
     isCurrent: false,
     summary:
-      "Developed and maintained the company landing page and product interfaces, translating UI designs into responsive, reusable and accessible components.",
+      "Developed backend services, automation tools and API integrations for data extraction, location-based services and AI-powered applications.",
     highlights: [
-      "Built responsive product interfaces across desktop, tablet and mobile with reusable components.",
-      "Integrated REST APIs, handling async data, loading states, errors and dynamic content.",
-      "Implemented navigation, forms, modals and interactive sections across the landing page and product.",
-      "Debugged UI, responsiveness and cross-browser issues; shipped through feature branches and code review.",
+      "Standardized GraphQL CRUD mutations, improving developer productivity by 30%.",
+      "Built a Puppeteer scraping solution processing 5,000+ UNESCO World Heritage sites daily with 98% accuracy.",
+      "Developed an AI-powered quest generator using LocationIQ Maps API and Gemini Flash 1.5, reducing creation time from two hours to five minutes.",
+      "Improved application reliability through error handling and data validation, reducing production bugs by 35%.",
+      "Collaborated on API integration and maintained Postman documentation and test collections."
     ],
-    tags: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Bootstrap"],
+    tags: [
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "GraphQL",
+      "Puppeteer",
+      "Gemini Flash 1.5",
+      "LocationIQ API",
+      "Linux"
+    ],
   },
+
   {
-    // NOTE: The CV lists this as "April 2025 – September 2026", but the
-    // Arestechub certificate is dated September 2025 and the SHANKS role starts
-    // October 2025 — so the end date is taken to be Sep 2025.
-    id: "arestechub-trainee",
-    role: "Frontend Developer Trainee",
-    company: "Arestechub (Bootcamp) · Lagos, Nigeria",
-    period: "Apr 2025 — Sep 2025",
+    id: "ringnetwork-intern",
+    role: "Backend Developer Intern",
+    company: "RingNetwork LLC · Accra, Ghana (Remote)",
+    period: "Jan 2025 — Mar 2025",
     isCurrent: false,
     summary:
-      "Designed and built two responsive landing pages from initial requirements through to implementation in an Agile team.",
+      "Developed backend services for an enterprise project management system using TypeScript, Node.js and PostgreSQL.",
     highlights: [
-      "Built reusable, well-structured UI components with HTML, CSS, JavaScript and React.",
-      "Implemented mobile-first layouts with Flexbox and CSS Grid.",
-      "Tested across screen sizes and browsers to find and fix responsiveness issues.",
-      "Took part in peer code reviews and Git-based collaboration.",
+      "Built backend services supporting over 50 active users.",
+      "Implemented cookie-based authentication and RBAC for four user roles.",
+      "Developed RESTful CRUD APIs with Zod validation and centralized error handling.",
+      "Designed a multi-tenant PostgreSQL database with row-level security and data isolation.",
+      "Optimized database queries and indexing, improving performance by 25%.",
+      "Collaborated with the team through Agile ceremonies and code reviews."
     ],
-    tags: ["HTML5", "CSS3", "JavaScript", "React"],
+    tags: [
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "pgAdmin",
+      "Zod"
+    ],
+  },
+  
+  {
+    id: "curve-africa-trainee",
+    role: "Backend Developer Trainee",
+    company: "The Curve Africa by Kora · Lagos, Nigeria",
+    period: "Sep 2023 — Apr 2024",
+    isCurrent: false,
+    summary:
+      "Gained practical experience building backend applications and REST APIs with JavaScript, Node.js and Express.js.",
+    highlights: [
+      "Developed backend applications and RESTful APIs using Node.js and Express.js.",
+      "Built CRUD operations and managed application data with MongoDB.",
+      "Implemented JWT authentication and reusable middleware.",
+      "Collaborated with developers using Agile practices and peer code reviews."
+    ],
+    tags: [
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JWT",
+      "REST APIs"
+    ],
   },
 ] as const;
 

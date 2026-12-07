@@ -10,18 +10,25 @@ const Narrative = () => {
       <div className="grid gap-8 md:grid-cols-5">
         <Reveal className="md:col-span-3">
           <p className="text-sm leading-7 text-ink-muted md:text-base">
-            I started out in the lab with a degree in Microbiology, and brought that
-            habit of careful observation into software. A frontend bootcamp at
-            Arestechub turned curiosity into craft — building responsive landing
-            pages from a blank brief, testing them on every screen I could find, and
-            learning to work through code review in a team.
+            I started with a degree in Banking and Finance, where analytical
+            thinking, attention to detail, and problem-solving shaped my
+            approach to challenges. My journey into software began with a
+            backend development bootcamp at The Curve Africa by Kora, where
+            curiosity grew into a passion for building server-side applications.
+            From developing REST APIs and managing databases to implementing
+            authentication and handling application logic, I’ve continued to
+            strengthen my skills in building secure, scalable, and reliable
+            backend systems.
           </p>
           <p className="mt-5 text-sm leading-7 text-ink-muted md:text-base">
-            Today I build production interfaces at SHANKS Africa: the public site and
-            admin dashboard of a live ticketing platform, and the real-time chat and
-            staff dashboard of an internal communication tool. The work that matters
-            most is the part users never notice — consistent components, clear
-            feedback in every state, and pages that stay fast on a slow network.
+            Today, I build and maintain backend systems at SHANKS Africa,
+            powering the entire ticketing platform, including its public site,
+            attendee, organizer, gate staff, and admin dashboards. I also
+            develop the backend for an internal communication tool, supporting
+            real-time chat, staff management, and notifications. My focus goes
+            beyond making APIs work — it’s about designing reliable services,
+            securing data, optimizing database performance, and ensuring
+            seamless communication across all parts of an application.
           </p>
         </Reveal>
 
@@ -31,8 +38,9 @@ const Narrative = () => {
               Working principle
             </p>
             <p className="mt-4 text-sm leading-7 text-ink">
-              Design every state, not just the happy path. Loading, empty and error
-              screens are where users decide whether to trust a product.
+              Design for reliability, not just functionality. Error handling,
+              data validation, security, and performance are what make users
+              trust a backend system.
             </p>
           </div>
         </Reveal>
